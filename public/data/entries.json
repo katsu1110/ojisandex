@@ -1042,5 +1042,23 @@
     "category_en": "Event Type",
     "image": "./images/ojisan-058.png",
     "created_at": "2026-11-08T00:14:55.792Z"
+  },
+  {
+    "id": 59,
+    "title_ja": "後出しドヤ顔おじさん",
+    "title_en": "The Hindsight-Hero",
+    "description_ja": "常に未来を予見していたかのように振る舞うおじさんの亜種。結果が出た途端、「ほら見ろ、俺が言った通りだろ？」と満面の笑みでドヤ顔をキメてくる。彼の言葉は霧のようで掴みどころがないが、結果の影に必ず出現し、その功績を主張する。",
+    "description_en": "A subspecies of middle-aged men who always act as if they foresaw the future. The moment results are out, they flash a triumphant grin and declare, \"See? Told you so!\" Their predictions are as vague as mist, yet they invariably appear in the wake of any outcome, claiming credit.",
+    "habitat_ja": "会議室、打ち上げの席、家族団らん",
+    "habitat_en": "Conference rooms, celebratory gatherings, family dinners",
+    "danger_level": 2,
+    "encounter_ja": "よく見かける",
+    "encounter_en": "Common",
+    "ability_ja": "結果論読み聞かせ、記憶改ざん (自分の中で)",
+    "ability_en": "Hindsight Recitation, Self-Memory Retcon",
+    "category_ja": "会話系",
+    "category_en": "Conversational Type",
+    "image": "./images/ojisan-059.png",
+    "created_at": "2026-11-15T00:14:31.838Z"
   }
 ]

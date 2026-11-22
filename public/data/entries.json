@@ -1060,5 +1060,23 @@
     "category_en": "Conversational Type",
     "image": "./images/ojisan-059.png",
     "created_at": "2026-11-15T00:14:31.838Z"
+  },
+  {
+    "id": 60,
+    "title_ja": "本質語りおじさん",
+    "title_en": "The Essence Evangelist",
+    "description_ja": "どんな些細な話題にも「これの本質はね…」と切り込み、深い洞察を披露しようと奮闘する種。話はしばしば抽象的な概念の迷宮入りとなり、結局誰もが知るような結論に着地する。しかし、本人は語り尽くした達成感に満ちた表情を浮かべている。",
+    "description_en": "This species attempts to dissect any topic, no matter how trivial, with a profound 'The essence of this is...' Their discourse often spirals into a labyrinth of abstract concepts, ultimately landing on conclusions already known to all. Yet, they beam with a self-satisfied expression, convinced of their profound contribution.",
+    "habitat_ja": "会議室、カフェ、オンラインミーティング",
+    "habitat_en": "Meeting rooms, cafes, online meetings",
+    "danger_level": 3,
+    "encounter_ja": "よく見かける",
+    "encounter_en": "Common",
+    "ability_ja": "あらゆる事象を哲学的にこねくり回す「本質迷宮」",
+    "ability_en": "\"Essence Labyrinth\": Philosophically contorts any phenomenon.",
+    "category_ja": "コミュニケーション系",
+    "category_en": "Communication Type",
+    "image": "./images/ojisan-060.png",
+    "created_at": "2026-11-22T00:14:23.865Z"
   }
 ]

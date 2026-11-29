@@ -1078,5 +1078,23 @@
     "category_en": "Communication Type",
     "image": "./images/ojisan-060.png",
     "created_at": "2026-11-22T00:14:23.865Z"
+  },
+  {
+    "id": 61,
+    "title_ja": "半額シールハンターおじさん",
+    "title_en": "The Half-Price Sticker Hunter",
+    "description_ja": "スーパーの閉店間際に出没する希少種。半額シールが貼られた商品を狙い、まるで獲物を追う猛獣のように陳列棚を徘徊する。目当ての商品を見つけた際のドヤ顔は、その日の狩りの成果を物語る。時には複数のおじさんと獲物の奪い合いになることも。",
+    "description_en": "A rare species primarily sighted near supermarket closing hours. They stalk the aisles like a predator, eyes peeled for items adorned with half-price stickers. The triumphant smirk upon securing their prey speaks volumes about the day's successful hunt. Occasionally, fierce competition arises among multiple such gentlemen for the same prize.",
+    "habitat_ja": "スーパーの食品売り場（閉店間際）",
+    "habitat_en": "Supermarket food section (near closing time)",
+    "danger_level": 3,
+    "encounter_ja": "夕方以降によく見かける",
+    "encounter_en": "Common in the evenings",
+    "ability_ja": "「半額サーチアイ」（遠くからでも半額シールを見つける動体視力）",
+    "ability_en": "\"Half-Price Search Eye\" (Kinetic vision to spot half-price stickers from afar)",
+    "category_ja": "ショッピング系",
+    "category_en": "Shopping Type",
+    "image": "./images/ojisan-061.png",
+    "created_at": "2026-11-29T00:14:27.533Z"
   }
 ]

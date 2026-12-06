@@ -1096,5 +1096,23 @@
     "category_en": "Shopping Type",
     "image": "./images/ojisan-061.png",
     "created_at": "2026-11-29T00:14:27.533Z"
+  },
+  {
+    "id": 62,
+    "title_ja": "メニューガン見おじさん",
+    "title_en": "The Menu-Staring Old Guy",
+    "description_ja": "居酒屋の席につくなり、タッチパネルやメニューを1ミリも動かさず、まるで国宝の鑑定でもしているかのように鼻をくっつけて凝視する生態を持つ。いざ注文の番になると「えーと、肉は…肉はあるのか？」と、すでに5回目であるはずの全ページ最初からの確認作業をリピートする。店員が来る気配を察知すると、急に「まだ決まってないです」と焦りだす二面性もあわせ持つ。見ているこちらは、早くそのページをめくらせてあげたくてもどかしくなる。",
+    "description_en": "As soon as he sits at an izakaya table, he glues his nose to the tablet or paper menu without moving it an inch, staring at it as if appraising a national treasure. When it's finally time to order, he repeats the process of checking from page one for the fifth time, muttering, 'Uh... do they have meat here?' Sensing a waiter approaching, he suddenly panics and blurts out, 'We're still deciding!' Observers can't help but feel an urgent itch to just turn the page for him.",
+    "habitat_ja": "個人経営の居酒屋、タッチパネル導入のファミレス",
+    "habitat_en": "Privately owned izakayas, touch-screen family restaurants",
+    "danger_level": 2,
+    "encounter_ja": "よく見かける",
+    "encounter_en": "Common",
+    "ability_ja": "「あれ、これなんだっけ？」と永遠に同じ料理を指さす",
+    "ability_en": "Pointing at the exact same dish forever while asking, 'Wait, what's this again?'",
+    "category_ja": "居酒屋系",
+    "category_en": "Izakaya Type",
+    "image": "./images/ojisan-062.png",
+    "created_at": "2026-12-06T00:13:46.288Z"
   }
 ]

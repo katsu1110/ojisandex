@@ -1132,5 +1132,23 @@
     "category_en": "Office & Out-and-About Type",
     "image": "./images/ojisan-063.png",
     "created_at": "2026-12-13T00:16:09.564Z"
+  },
+  {
+    "id": 64,
+    "title_ja": "無料Wi-Fi接続格闘おじさん",
+    "title_en": "The Public Wi-Fi Connection Gladiator",
+    "description_ja": "カフェや駅のフリーWi-Fiに挑むものの、利用規約のスクロール途中でイライラして挫折する生態を持つ。なぜかスマホの画面を顔から数センチの距離まで近づけ、「繋がらねぇな！」と独り言を呟きながら周囲を威圧する。結局4G回線でサクッと接続を済ませるが、そのプライドから「あえての通信制限回避だ」と虚勢を張るのがお約束である。",
+    "description_en": "A fascinating specimen who attempts to connect to free Wi-Fi at cafes and stations, only to get frustrated and give up while scrolling through terms of service. He holds his smartphone inches from his face, muttering 'Why won't this connect?!' and unintentionally intimidating those around him. Ultimately resorting to his mobile data, he proudly claims he did it 'to save battery' to preserve his fragile ego.",
+    "habitat_ja": "カフェの窓際席、電波の不安定な地下街",
+    "habitat_en": "Cafe window seats, underground shopping malls with spotty reception",
+    "danger_level": 2,
+    "encounter_ja": "よく見かける",
+    "encounter_en": "Common",
+    "ability_ja": "「これセキュリティ危なくない？」という突然の治安維持アピール",
+    "ability_en": "Sudden cybersecurity warnings to mask his tech struggles",
+    "category_ja": "カフェ・移動系",
+    "category_en": "Cafe & Commuter Type",
+    "image": "./images/ojisan-064.png",
+    "created_at": "2026-12-20T00:11:02.822Z"
   }
 ]
